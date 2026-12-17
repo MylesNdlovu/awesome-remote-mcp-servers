@@ -1154,6 +1154,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [TalaLevel](https://talalevel.com) `https://app.talalevel.com/mcp`
   [![TalaLevel MCP connector](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level/badges/score.svg)](https://glama.ai/mcp/connectors/com.talalevel.app/tala-level)
   🔐 - Search leads, read their calls, texts and emails, add notes and tasks, and draft or send follow-ups you confirm.
+- [Trendstec Reply](https://trendstec.com/developers) `https://trendstec.com/mcp`
+  [![Trendstec Reply MCP connector](https://glama.ai/mcp/connectors/com.trendstec/reply/badges/score.svg)](https://glama.ai/mcp/connectors/com.trendstec/reply)
+  🔑 - AI receptionist for small businesses: learn from a site, set hours and replies, run web chat and Telegram, pull leads.
 - [Workspace369](https://workspace369.com) `https://mcp.workspace369.com/mcp`
   [![Workspace369 MCP connector](https://glama.ai/mcp/connectors/com.workspace369/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.workspace369/mcp)
   🔐 - Manage clients, proposals, e-sign contracts, invoices, projects, calendar and time tracking for client-work businesses.
